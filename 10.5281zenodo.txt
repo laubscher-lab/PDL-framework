@@ -467,3 +467,33 @@ D72v4
 https://doi.org/10.5281/zenodo.23883245 
 D72e — Non-circular emergence of the gravitational constant from the fine-structure constant: the parity-leakage cascade α_G = [α(1+δ)]^18 and the sealed predictive architecture 
 D72e_v2_4.pdf 
+
+A01 
+https://doi.org/10.5281/zenodo.24907662 
+A01 — The Axioms C1′–C4′ of Model M4: One explicit axiom set for the Projective Dynamic Logo 
+A01_axioms.pdf 
+
+E01 
+https://doi.org/10.5281/zenodo.24907963 
+E01 — Errata and Status Corrections to the PDL Corpus: Documents D01 to D72e, with points deferred to the global mapping DM v38 	
+E01_errata_corpus.pdf 
+
+P01 
+https://doi.org/10.5281/zenodo.24908184 
+P01 — The Proton in the Projective Dynamic Logo: A regular binary sea, complete-graph cores and one architecture for the mass ratio and the fine-structure constant (model M4) 
+P01_proton.pdf 
+
+P02 
+https://doi.org/10.5281/zenodo.24908383 
+P02 — The Neutron in the Projective Dynamic Logo: One piece, two regimes, surtension and the mean life (model M4) 
+P02_neutron.pdf 
+
+G01 
+https://doi.org/10.5281/zenodo.24908458 
+G01 — Gravitation in the Projective Dynamic Logo: The environment as a binary trame, the flux of reading and the conservation of passage events (model M4) 
+G01_gravitation.pdf 
+
+G02 
+https://doi.org/10.5281/zenodo.24908532 
+G02 — The Value of Newton's Constant in the Projective Dynamic Logo: A composition of logical probabilities on the face-centred cubic trame (model M4) 
+G02_value_of_G.pdf 
