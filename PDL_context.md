@@ -1,6 +1,7 @@
 # PDL Programme — Context and State
-*Last updated: Session 79 — 30 October 2026 (correction d'affectation proton (24,24,28)/76 ; spin 23/76 ; D72 v2 publié 10.5281/zenodo.23793426 ; DM37 construit, DOI à réserver)*
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
+*Last updated: 7 December 2026 — modèle logique M4 ; A01, E01, P01, P02, G01, G02 et DM v38 rédigés, DOI réservés, dépôts Zenodo en brouillon (publication par Cédric)*
+*(**Période M4 — 1er novembre au 7 décembre 2026** : audit complet du corpus D01–D72e consigné dans l'erratum **E01** (113 entrées) ; passage du corpus C1–C4 au **modèle logique M4** (axiomes C1′–C4′, 59 principes décidés par Cédric, document **A01**) ; proton (**P01** : mer régulière de 3432 entités, 1/α = 137,036002 à +0,02 ± 0,05 ppm, m_p/m_e = 1835,981 à −94 ± 28 ppm), neutron (**P02** : m_n − m_p = 2,49 ± 0,09 m_e, τ_n = 892 ± 15 s), gravitation (**G01** : trame cubique à faces centrées, Schwarzschild extérieur exact) et valeur de G (**G02** : G = 6,674536·10⁻¹¹, +1,6 σ, principes posés en connaissant la cible) ; **DM v38** refondue autour de M4. Registre versionné R4.91 et journal sur le Drive « Quantique ». Détail : section « Période M4 » en fin de fichier.)*
+*Précédente mise à jour : Session 79 — 30 October 2026 (correction d'affectation proton (24,24,28)/76 ; spin 23/76 ; D72 v2 publié 10.5281/zenodo.23793426 ; DM37 construit, DOI à réserver)*
 *Last updated: Session 74 (suite) — 24 July 2026*
 *(**Session 74 (suite) — EXPLORATION DU LANGAGE COMBINATOIRE, EXTENSION PHILOSOPHIQUE DE D19, D19ad ET DL03 DÉPOSÉS, DM v33** : prolongement de la Session 74 (audit D47v2 ci-dessous), même journée de travail élargie. Trois volets. **(1) Exploration exploratoire du langage combinatoire** (non déposée en tant que telle) : alphabet de l'électron comme code correcteur d'erreur linéaire vérifié (distance minimale 3, borne de Hamming saturée, zéro redondance aux paires de distance minimale, y compris sur Q₃) ; famille de Cayley K₄/C₄ sur Z₂×Z₂ et croissance de l'hypercube Q_k (L_k=5,30,2288) ; convergence à trois voies sur n=4 (DL02, D66, nouveau critère de régularité d'orbite) partageant le facteur algébrique exact (n−4) ; recherche de points fixes de Von Neumann parmi les 16 instructions (2/16 fixent, mais artefacts de jauge — pas un vrai mouvement) ; carte du tableau périodique à 36 éléments avec colonne « entités pulsantes » ; résultat négatif honnête sur l'affinité combinatoire (modèle 5^v trop plat). **(2) Extension philosophique de D19/DN, publiée comme D19ad** : dialogue socratique avec Cédric (reprenant une réduction philosophique menée par Cédric en amont, indépendamment de toute présupposition physique) aboutissant à deux résultats — dérivation du caractère binaire de la distinction minimale de C1 depuis un acte unique de distinction (pas une simple affirmation comme dans D19/DN), et dissolution du « problème du porteur » (ce qui doit rester identique entre l'inscription d'une trace et sa lecture) par la négation de l'instant discret avant la première distinction ; un problème ouvert résiduel consigné (comment un acte a lieu sans instant préalable). Comparaison ligne à ligne contre D19 et DN (texte source récupéré directement en .tex) confirmant que ces deux résultats sont un apport réel, pas une redite. Correction en cours de route : le document long initialement confondu avec « D20 » est en réalité **DN** (DOI distinct, 10.5281/zenodo.19076555), erreur détectée en consultant le registre plutôt que la mémoire de session. **DOI D19ad : à réserver (non encore déposé).** **(3) DL03 déposé**, document technique consolidant les résultats vérifiés du volet (1) : code linéaire de l'alphabet électronique, famille de Cayley/hypercube, convergence triple sur n=4. **DOI DL03 : à réserver (non encore déposé).** Décision éditoriale : trois registres distincts (philosophie, résultat technique vérifié, exploration ouverte) gardés séparés plutôt que fusionnés en un seul document, sur le modèle D64/D65 et D66/D67 déjà appliqué dans le corpus ; le volet (1) reste non formalisé (exploratoire) tant qu'il n'est pas mûr. Discussion sur l'âme et la noétique classique explicitement exclue de tout document technique (accord des deux parties). **En conséquence, DM v33 déposée** — intègre D19ad (entrée table + description seulement, hors chaîne technique C1–C4, comme D19/D20/DN) et DL03 (nouvelle Section 26, théorèmes complets, nouvelle figure de dépendance, Layer L-DL mis à jour, nouveau problème ouvert DL-OP4 : bijection entre les trois mécanismes de n=4). **DOI DM v33 : à réserver (non encore déposé) — remplacera v32, 10.5281/zenodo.21411025.** Deux incidents de compilation réels rencontrés et corrigés lors de la production de D19ad et DL03 (collision de commande `\openbox`/`tcolorbox`, absence de vrai compteur de théorème malgré compilation « propre ») — voir note méthodologique ci-dessous. Fichier `10.5281zenodo.txt` vérifié : le registre GitHub s'arrête à D45 ; DOI D46–D67 confirmés uniquement via mémoire de session déjà croisée à une date antérieure — écart à signaler à Cédric pour mise à jour du registre lui-même.)*
 *(**Session 74 — AUDIT D'INTÉGRITÉ D47, OP14 ROUVERT, DM v32 DÉPOSÉE** : audit complet mené sur D47 (OP13, lemme miroir, nombres magiques, OP14) à la demande de Cédric, avec quatre scripts de vérification indépendants. OP13 et les sept nombres magiques re-vérifiés, inchangés. La table de remplissage de D40 (colonnes r et E) d'abord suspectée corrompue (première reconstruction naïve : 6,2% de correspondance avec les données IAEA) puis disculpée après vérification exhaustive — cohérence interne parfaite (ΔE = 2(r−1), 31/31 sans exception). Cause racine identifiée : l'équation N_min(Z) = 20 + Σr_exc(Z'), présente dans D40 et recopiée dans D47, omet un facteur 2 ; la relation correcte est N_min(Z) = 20 + 2·Σr_exc(Z'). Une fois ce facteur restauré, la table originale de D40 reproduit 74 à 88% de la vallée de stabilité expérimentale (résidu réduit à 12,5% sous une définition élargie de « stable » incluant les isotopes quasi-stables à très longue durée de vie comme ⁵⁰Cr) — la règle simplifiée de D47v1 (r_exc=0 aux fermetures, 1 sinon) ne reproduit en revanche aucune des 31 frontières testées (0%). Le remark de D47v1 affirmant l'absence de valeurs 2/3 dans la table de D40 pour Z=22–82 est également factuellement erroné (19/31 contre-exemples). Conjecture exploratoire H_d/2 (r_exc = degénérescence active/2) testée et éliminée (16,1%). **D47v2 publié** — OP14 rouvert, D47v1 retiré sur ce seul point (OP13 et nombres magiques inchangés). Fait notable : D44v2, pourtant postérieur à D47v1, listait déjà OP14 comme ouvert en citant D22/D40 (pas D47) — l'incohérence n'avait donc pas complètement infusé dans le suivi interne du corpus, même avant cet audit. DOI D47v2 : **10.5281/zenodo.21410146**. Quatre scripts de vérification déposés avec le document. En conséquence, **DM v32 déposée** — DOI : **10.5281/zenodo.21411025**, remplace v31 (10.5281/zenodo.21384063). Ne modifie aucun autre document du corpus (D01–D67, N01, N02 inchangés) : Théorème 12.5 (D47v1) remplacé par un énoncé de problème ouvert, Corollaire 12.6 (vallée de stabilité) réécrit (74–88%, plus « théorème inconditionnel à 100% »), Open Problem 18.15 (OP14) repassé de « résolu » à « ouvert, priorité haute », entrée D47/D47v2 et Layer L6 (table épistémique) mis à jour, nœud D47 de la carte de dépendance (Figure 1) relabellisé. Historique complet v1–v32 conservé dans le document. Fichier `10.5281zenodo.txt` et présent fichier à resynchroniser en conséquence.)*
@@ -14,41 +15,20 @@
 *(**Session 67 — COLLABORATION PDL–OFN, avancées structurelles majeures** : cinq connexions précises entre PDL et OFN établies ou clarifiées au cours d'un échange approfondi avec Oleg Evdokimov. (1) N02 draft (B2_PDL_OFN_bridge.tex, 8 pages, PDL side only) rédigé, compilé, envoyé à Oleg pour la contribution OFN — sections 5 (S_sr et trois générations), table de comparaison colonne OFN, et références OFN restent à compléter. (2) Première entrée de la table de comparaison N02 avec statut « identité mathématique » (pas « analogie candidate ») : la tripartition {A,B,C} de K_{2,2,2} = L(K4) est exactement l'ensemble des trois matchings parfaits de K4, déjà théorème inconditionnel de PDL (D58 Lemme L2, D61). (3) Connexion algébrique φ/γ confirmée : φ = 2 − γ/2 (identité exacte dans Q(√5)), γ = 3−√5 étant le gap spectral de Ω₂₁ (OFN) et φ le nombre d'or (PDL, via κ = 310φ/11017) — γ entre dans k structurellement via cette identité, k lui-même étant en Q(√5)^(1/18), pas dans Q(√5). (4) L(K4) ≅ K_{2,2,2} vérifié computationnellement ; erreur d'Oleg sur Aut(L(K4)) corrigée : Whitney ne s'applique pas à K4 (cas exceptionnel), Aut(K_{2,2,2}) = S₂≀S₃ d'ordre 48 (Oh), pas S4 d'ordre 24. (5) Connexion 4+6=10 : K4 a 4 sommets (entités) + 6 arêtes (relations) = 10 éléments, en correspondance structurelle avec dim P(1,3) = 4 translations + 6 générateurs de Lorentz = 10, déjà noté dans D35/D61. Script de verrouillage PDL_N02_identity_lockdown_v2_reinforced.py (13 PASS, 0 FAIL) produit et déposé pour l'identité n_u − 1 = p_k1 = 23. Plusieurs propositions d'Oleg évaluées et corrigées selon le protocole établi : formule ε_geom ≈ 2·k·γ/43 (post-hoc, documentée comme curiosité numérique), GM-scale (redondance algébrique, 2 paramètres libres indépendants pas 3), coincidence 1682/11017 (Oleg lui-même a reconnu les paramètres libres a posteriori). Documents "Three Roads to the Periodic Table" (Varlamov non contacté, dépôt Zenodo en attente) et "unified_theory.pdf" (Evdokimov, Bachani, Ryss) reçus et évalués — HSU2 apparaît comme conjecture dans Three Roads, à corriger (D60 → théorème). Mail à Varlamov (varlamov@sibsiu.ru) envoyé avec Oleg en copie pour validation de l'usage de son travail.)*
 *(Cette édition conserve, à la demande explicite de Cédric, la reconstitution complète et non abrégée des Sessions 1 à 49 — voir la note méthodologique au début de la section « Session History ».)*
 
-        {
-            "imports": {
-            }
-        }
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 ---
 
-        startSessionPolling(
-        );
-        document.addEventListener("click", (event) => {
-            const link = event.target.closest("a[data-once-link]");
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 ## Programme Summary
 
-            if (!link) {
-                return;
-            }
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
+**État au 7 décembre 2026.** Le programme repose désormais sur le **modèle logique M4** (A01) : des entités binaires passives, des relations qui « voient » quand leurs entités diffèrent, une passe collective exacte de l'onde de fermeture ($G^2=1$), la fuite (relation manquante) comme seul défaut, l'énergie $u=m_ec^2/6$ par relation. Le proton est une fermeture hiérarchique de trois cœurs $K_{24},K_{24},K_{28}$ posés comme motifs sur la mer triangulée la plus régulière (3432 entités, 10 290 relations) ; le neutron porte l'électron dans un cœur $d$ ; l'environnement est une trame cubique à faces centrées dont le flux de lecture est la gravitation. Les sorties de M4 et leurs statuts sont dans DM v38 (Partie I). Le corpus D01–D72e reste déposé tel quel ; chaque résultat porte le statut donné par E01 et DM v38 (remplacé sous M4, suspendu jusqu'à re-dérivation sous C1′–C4′, retiré, ou debout). Aucun résultat du corpus n'est combiné avec M4 avant re-dérivation. Le résumé ci-dessous décrit le programme tel qu'il était avant M4 ; il est conservé pour l'historique.
+
+*Résumé antérieur (corpus C1–C4, jusqu'en octobre 2026) :*
+
 The Projective Dynamic Logo (PDL) programme derives fundamental physical constants and structures from four axioms on finite signed graphs, without presupposing spacetime, particles, or fields. The minimal admissible closure under these axioms is the complete graph K₄ on four vertices and six edges, identified with the electron prototype (R_e = 6). The proton is the minimal hierarchical composite, uniquely characterised by the integer quintuplet (24, 28, 930, 10087, 11017).
 
-            if (link.getAttribute("aria-disabled") === "true") {
-                event.preventDefault();
-                return;
-            }
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 ---
 
-            const { disabledClass } = link.dataset;
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 ## Complete DOI Index (Zenodo canonical order — verified Session 62 ; D45/D64 mis à jour en v2, Session 63 ; D65 ajouté Session 66, D66/N02 Sessions 71–72, D67/DM v31 Session 73 ; D47 mis à jour en v2, DM mise à jour en v32, Session 74 ; D19ad, DL03, DM v33 ajoutés Session 74 suite — DOI à réserver pour les trois, non encore déposés ; **D68 déposé Session 75 suite — 10.5281/zenodo.21997433 ; D69 rédigé, compilé et vérifié, DOI à réserver** ; **D05 mis à jour en v2, Session 76 — 10.5281/zenodo.22066454 ; D69 déposé — 10.5281/zenodo.21999711 ; DM v34 déposée — 10.5281/zenodo.22067627**. **Anomalies du registre relevées Session 76 (suite), à corriger** : D23, D44 v1 et D47v2 sont absents de `10.5281zenodo.txt` ; le `.bib` de DM v33 portait pour D42 et D45 des DOI de versions antérieures à celles du registre, désormais alignés dans le `.bib` v34.)
 
-            if (disabledClass) {
-                link.classList.add(...disabledClass.trim().split(/\s+/));
-            }
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 | Label | DOI | Title (abbreviated) |
 |-------|-----|---------------------|
 | D01 | 10.5281/zenodo.18462686 | Emergence of physical reality in PDL |
@@ -79,7 +59,7 @@ The Projective Dynamic Logo (PDL) programme derives fundamental physical constan
 | D21 | 10.5281/zenodo.19056994 | Universal coherence leakage: bridge α↔G |
 | DN | 10.5281/zenodo.19076555 | Whatever We May Be (popular book) |
 | D22 | 10.5281/zenodo.19164084 | Nuclear stability and the periodic table |
-| D23 | 10.5281/zenodo.19197268 | Topological origin of exponent 18 |
+| D23 | 10.5281/zenodo.19197268 | Topological origin of exponent 18 (v2, libellé D23v2 dans le registre) |
 | D24 | 10.5281/zenodo.19206960 | Closure-density dependence of G_eff |
 | D25 | 10.5281/zenodo.19219858 | Parameter-free bridge α↔G |
 | D26 | 10.5281/zenodo.19221310 | Cosmological resolution via PDL |
@@ -100,7 +80,7 @@ The Projective Dynamic Logo (PDL) programme derives fundamental physical constan
 | D41 | 10.5281/zenodo.19384396 | Island of inversion: ⁸⁴,⁸⁶Mo |
 | D42 | 10.5281/zenodo.20041348 | H3 from C1–C4: Equiparticipation Lemma |
 | D43 | 10.5281/zenodo.19678389 | Causal chain C1–C4 → G |
-| D44 | 10.5281/zenodo.19678474 | Filter factor k from axioms |
+| D44 | 10.5281/zenodo.19678474 (v1, retirée) ; **10.5281/zenodo.21221113 (v2)** | Filter factor k (v1) ; OP-B rouvert (v2, libellé D44v2 dans le registre) |
 | D45 | 10.5281/zenodo.20866017 (v2) | PBH threshold; Fermi-LAT (v2: spectre complet GammaPBHPlotter/BlackHawk) |
 | DN-fr | 10.5281/zenodo.19924230 | Quoi que nous soyons (FR) |
 | D46 | 10.5281/zenodo.19956932 | Born Level 2: U(1) from K₄ |
@@ -140,37 +120,31 @@ The Projective Dynamic Logo (PDL) programme derives fundamental physical constan
 | D68 | 10.5281/zenodo.21997433 | The pulsation as a bipartition; complete classification of C1-admissible laws; singleton obstruction theorem; errata D46 (×2) et D43 — **déposé Session 75 suite** |
 | D69 | 10.5281/zenodo.21999711 | The proximity rule P: minimax selection on signed graphs; closed enumeration on cycles; Lucas identity; complete/sparse dichotomy — **déposé** |
 | DM v32 | 10.5281/zenodo.21411025 | Global Mapping v32 (superseded by v33 below — OP14 rouvert, D47v2 intégré ; remplace v31 — 10.5281/zenodo.21384063, elle-même remplaçant v30 — 10.5281/zenodo.21228274, elle-même remplaçant v29 — 10.5281/zenodo.20701571) |
-| D19ad | *à déposer* | On the Necessity of the Binary Distinction and the Dissolution of the Bearer Problem: An Addendum to D19 (Session 74 suite) |
-| DL03 | *à déposer* | The Electron Alphabet, the Cayley–Hypercube Family, and a Threefold Characterisation of n=4 (Session 74 suite) |
+| D19ad | 10.5281/zenodo.21518530 | On the Necessity of the Binary Distinction and the Dissolution of the Bearer Problem: An Addendum to D19 (Session 74 suite) |
+| DL03 | 10.5281/zenodo.21518902 | The Electron Alphabet, the Cayley–Hypercube Family, and a Threefold Characterisation of n=4 (Session 74 suite) |
 | DM v33 | 10.5281/zenodo.21520303 | Global Mapping v33 (**supersédée par v34** — contenait I3, I4, I10 et la revendication de fermeture inconditionnelle ; remplaçait v32 — 10.5281/zenodo.21411025) |
-| **DM v34** | **10.5281/zenodo.22067627** | **Global Mapping v34 (COURANTE)** — premier retrait public d'une revendication de fermeture inconditionnelle. H$\varphi$ nommée, OP-B rouvert, D68/D69 intégrés, sections H$\varphi$ / règle de la mer / D68-D69 nouvelles, neuf problèmes ouverts, prédiction P20. Remplace v33 |
+| DM v34 | 10.5281/zenodo.22067627 | Global Mapping v34 (**supersédée** — v35/v36/v37 puis **v38**, voir lignes ajoutées le 7 décembre 2026) — premier retrait public d'une revendication de fermeture inconditionnelle. H$\varphi$ nommée, OP-B rouvert, D68/D69 intégrés, sections H$\varphi$ / règle de la mer / D68-D69 nouvelles, neuf problèmes ouverts, prédiction P20. Remplace v33 |
+| D70 | 10.5281/zenodo.23775498 | Composite κ = 310φ/11017 et rapport matière noire/baryonique (heuristique) |
+| D71 | 10.5281/zenodo.23776625 | Fuite du proton par parité ; théorème de parité |
+| D72e | 10.5281/zenodo.23883245 | Cascade α_G = [α(1+δ)]^18 (libellé D72v4 dans le registre ; D72 v1 10.5281/zenodo.23783579 et v2 10.5281/zenodo.23793426 non listées au registre) |
+| DM v37 | 10.5281/zenodo.23794773 | Global Mapping v37 (supersédée par v38) |
+| **A01** | **10.5281/zenodo.24907662** | **Axiomes C1′–C4′ du modèle M4 ; 59 principes** — DOI réservé 6–7 déc. 2026 |
+| **E01** | **10.5281/zenodo.24907963** | **Errata et statuts du corpus D01–D72e ; R1–R11 ; M1–M6** — scripts v46, v53 joints |
+| **P01** | **10.5281/zenodo.24908184** | **Le proton sous M4** — 29 scripts joints |
+| **P02** | **10.5281/zenodo.24908383** | **Le neutron sous M4** — 11 scripts joints |
+| **G01** | **10.5281/zenodo.24908458** | **Gravitation sous M4 : trame, flux de lecture, Schwarzschild** — v110, v259–v262 joints |
+| **G02** | **10.5281/zenodo.24908532** | **Valeur de G : composition de probabilités logiques** — v262–v266 joints |
+| **DM v38** | **10.5281/zenodo.24934070** | **Global Mapping v38 (COURANTE) — refonte centrée sur M4** ; nouvelle version de DM v37 |
 | PDL_N02_lockdown | *à déposer groupé avec N02* | PDL_N02_identity_lockdown_v2_reinforced.py : 13 PASS, 0 FAIL |
 
-            link.setAttribute("role", "link");
-            link.setAttribute("aria-disabled", "true");
-        });
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 ---
 
-            checkAuthSession(
-                "AOQ08RwEu359K+ld6VMW2Mq35u/IsfhXf2iPIi0gKmk"
-            );
-      // Workaround for https://bugzilla.mozilla.org/show_bug.cgi?id=1404468
-      const isFirefox = true;
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 ## Dissemination Status — Academia.edu & ResearchGate (mis à jour Session 69)
 
-    <main class="pf-v5-c-login__main">
-        <h1 class="pf-v5-c-title pf-m-3xl" id="kc-page-title">  template: login.ftl
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 *Zenodo reste la seule source de vérité pour les DOI (voir `10.5281zenodo.txt` et l'index ci-dessus). Cette section suit uniquement quels documents sont, en plus, dupliqués sur Academia.edu et ResearchGate à des fins de visibilité et d'engagement avec d'autres chercheurs. Statut établi par déclaration directe de Cédric ; non vérifié automatiquement (les deux plateformes bloquent l'accès direct — 429 sur ResearchGate lors de la dernière tentative de vérification).*
 
-        Sign in to your account
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 ### ResearchGate — 20 documents publiés
 
-</h1>
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 | Label | DOI | Rôle dans le corpus |
 |-------|-----|----------------------|
 | D01 | 10.5281/zenodo.18462686 | Article fondateur : axiomes C1–C4, K₄, architecture du proton |
@@ -194,13 +168,9 @@ The Projective Dynamic Logo (PDL) programme derives fundamental physical constan
 | D-exp-Zr | 10.5281/zenodo.20321750 | Transition de phase quantique, isotopes de zirconium |
 | DM v30 | 10.5281/zenodo.21228274 | Global Mapping — document de navigation du corpus complet |
 
-  PRESERVED-HISTORY: content below comes from the uploaded PDL_context.md and is kept integrally (restored 2026-10-29):
 **Trous identifiés (non encore comblés) :** aucun document du secteur SU(2)/U(1) intermédiaire (D46, D57, D59, D60, D61) n'est présent — le lecteur RG voit désormais l'axiomatique (D01, D16, D16a) et l'aboutissement (D58, D62, D63), mais pas les étapes intermédiaires de construction du groupe de jauge. D12 (constante de structure fine α) et D21/D25 (pont α–G) sont également absents malgré leur rôle central dans la chaîne causale.
 
-  template: login.ftl
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 ### Academia.edu — 7 documents publiés (+ 1 doublon à corriger)
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 | Label | DOI | Rôle dans le corpus |
 |-------|-----|----------------------|
 | D47 | 10.5281/zenodo.19967918 | Nombres magiques, tableau périodique |
@@ -212,58 +182,26 @@ The Projective Dynamic Logo (PDL) programme derives fundamental physical constan
 | N01 | 10.5281/zenodo.20523343 | Pont PDL–OFN : β₁(K₄) = 3 = b₁(Ω₂₁) |
 | N02 | 10.5281/zenodo.21333913 | From Z₃ to Three Generations (Evdokimov & Laubscher, 12 pp.) |
 
-        <label for="username" class="pf-v5-c-form__label">
-                                        Email
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 **Anomalie non résolue :** une entrée DL01 dupliquée a été détectée sur Academia.edu lors d'une session antérieure — à corriger manuellement (fusionner ou supprimer le doublon) avant tout nouveau dépôt sur cette plateforme.
 
-        </label>
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 **Écart structurel entre les deux plateformes :** ResearchGate est nettement plus fourni (20 vs 7) et couvre désormais les fondations (D01, D16, D16a) grâce aux dépôts de cette session ; Academia.edu reste concentré sur les résultats de clôture (D47, D50, D53, D55, D61, DS01) sans jamais donner accès aux axiomes eux-mêmes. Un rattrapage minimal sur Academia.edu (au moins D01) serait cohérent avec la même logique de fondation-avant-résultat déjà appliquée à ResearchGate.
 
                 
-                aria-invalid=""/>
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 ---
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 ## Session History (Sessions 1–64, complète)
 
-  PRESERVED-HISTORY: content below comes from the uploaded PDL_context.md and is kept integrally (restored 2026-10-29):
 *Note méthodologique sur les Sessions 1–49 : aucun journal détaillé de cette période n'existe — ni dans les échanges, ni dans la version GitHub de ce fichier (qui commence déjà « abridged » à la Session 50). Ce qui suit est une **reconstitution** établie à partir de l'ordre chronologique réel des DOI Zenodo (qui ne suit pas l'ordre des numéros Dxx — par exemple D42 a été déposé après D52) et du contenu effectif de chaque document, lu directement dans le dépôt GitHub. Les dates précises de session ne sont pas récupérables ; les regroupements (plusieurs documents par session) suivent la proximité chronologique réelle des dépôts, à l'image de ce que les Sessions 50–56 font déjà pour les versions de DM. Numéros de session attribués par ordre chronologique réel jusqu'à D44 inclus (Session 49), pour rejoindre exactement la Session 50 = D57 déjà fixée par le fichier existant.*
 
-        <label for="password" class="pf-v5-c-form__label">
-            Password
-        </label>
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 **Session 1 — D01 déposé :** Document fondateur. Introduction du Logo Dynamique Projectif (LDP) : reconstruction de la réalité physique depuis des axiomes purement relationnels sur graphes signés, sans présupposer espace, temps, ou particules. Dérivation du bloc minimal (4,6), identifié à l'électron au repos ; architecture hiérarchique du proton (cœurs de valence, mer relationnelle, surface active finie). Réinterprétation de ħ, α, k_B, et G comme ratios de cohérence interne. DOI : 10.5281/zenodo.18462686.
 
-                  aria-invalid=""/>
-                aria-controls="password" data-password-toggle
-                data-icon-show="fa-eye fas" data-icon-hide="fa-eye-slash fas"
-                data-label-show="Show password" data-label-hide="Hide password" id="password-show-password">
-            <i class="fa-eye fas" aria-hidden="true"></i>
-    <label for="rememberMe" class="pf-v5-c-check">
-        class="pf-v5-c-check__input"
-        type="checkbox"
-        id="rememberMe"
-        name="rememberMe"
         
-      />
-    </label>
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 **Session 2 — D02 déposé :** Introduction généraliste à PDL, reprise et clarification du document fondateur pour un public plus large. DOI : 10.5281/zenodo.18463130.
 
-  PRESERVED-HISTORY: content below comes from the uploaded PDL_context.md and is kept integrally (restored 2026-10-29):
 **Session 3 — D01F déposé :** Traduction française du document fondateur (« L'émergence de la réalité physique »). DOI : 10.5281/zenodo.18475542.
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 **Session 4 — D03 déposé :** Mise en forme IMRaD (Introduction-Méthodes-Résultats-Discussion) du programme, pour faciliter la lecture académique standard. DOI : 10.5281/zenodo.18509648.
 
-  PRESERVED-HISTORY: content below comes from the uploaded PDL_context.md and is kept integrally (restored 2026-10-29):
 **Session 5 — D04 déposé :** Dialogue comparatif entre PDL et la Théorie de l'Objectivité (TO, ontologie modale-axiomatique fondée sur les Sept Vérités Absolues). Identification de compatibilités structurelles et de points de tension ; affinement du traitement ontologique de la persistance, de l'observation et des frontières. DOI : 10.5281/zenodo.18580925.
 
-          type="submit" >
-  Sign in
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 **Session 6 — D05 déposé :** Émergence du nombre d'or φ dans la surface active du proton — première apparition de R_surf=φ·r_val/3 comme paramètre d'optimisation relationnelle. DOI : 10.5281/zenodo.18581453.
 
 **Session 7 — D06 déposé :** Première justification structurée de l'exposant entier 18 dans l'amplification hiérarchique de la fuite de cohérence ε — présenté comme le nombre minimal de filtres de cohérence indépendants à traverser, pas un paramètre ajusté. DOI : 10.5281/zenodo.18581807.
@@ -448,24 +386,10 @@ The Projective Dynamic Logo (PDL) programme derives fundamental physical constan
 
 ---
 
-  template: login.ftl
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 *Fil 1 — redécouverte de D08 (2025), jamais reliée jusqu'ici à OP-D64-3 :*
 - D08 (« Logical leakage as self-maintained probability ») contient déjà, en germe : (i) la réinterprétation de η(G) comme probabilité sous mesure uniforme sur les triplets de sommets — théorème complet, preuve rigoureuse ; (ii) η_L comme **probabilité auto-entretenue**, déterminée par le même principe d'optimisation (C4) qui la minimise — pas une probabilité imposée de l'extérieur ; (iii) le **« paradoxe entropique logique »**, nommé explicitement — exactement l'argument de conjonction combinatoire (plus de hiérarchie = intersection de contraintes plus rare = plus de fuite) reconstruit indépendamment cette session par discussion ; (iv) une **pseudo-métrique de coût de cohérence** $d(C_1,C_2)=\inf_{\mathcal J}(\eta(G_{12})-\max(\eta(G_1),\eta(G_2)))_+$, mais explicitement qualifiée par l'auteur lui-même de **« heuristique »**, avec la pièce manquante nommée : une spécification précise de $\mathcal J(C_1,C_2)$ (les plongements joints admissibles) — jamais construite, ici ni dans les deux documents qui la reprennent (D11 « Towards Einstein-Dirac Unification » : promotion schématique à une métrique lorentzienne emergente, jamais vérifiée ; D24 « Closure-Density Dependence » : même statut, citée comme contexte seulement). Confirmé que η_L (D08/D24) = ε_G (D43/D44), même nombre sous deux noms.
 - **Vérifié : η_L=0,0075197 = ε_G exactement** — tout test ultérieur sur l'un est numériquement identique à un test sur l'autre (leçon à ne pas oublier).
 
-          Or sign in with
-      <ul class="pf-v5-c-login__main-body pf-v5-u-pl-0 pf-v5-u-pr-0 ">
-              <li class="pf-v5-u-pb-sm">
-                  <a data-once-link data-disabled-class="pf-m-aria-disabled" id="social-entra-id"
-                          class="pf-v5-c-button pf-m-secondary pf-m-block pf-v5-u-display-flex pf-v5-u-align-items-center pf-v5-u-justify-content-space-between" aria-label="Entra ID"
-                                <svg viewBox="0 0 512 512" aria-hidden="true">
-                                    <path d="M239.1 6.3l-208 78c-18.7 7-31.1 25-31.1 45v225.1c0 18.2 10.3 34.8 26.5 42.9l208 104c13.5 6.8 29.4 6.8 42.9 0l208-104c16.3-8.1 26.5-24.8 26.5-42.9V129.3c0-20-12.4-37.9-31.1-44.9l-208-78C262 2.2 250 2.2 239.1 6.3zM256 68.4l192 72v1.1l-192 78-192-78v-1.1l192-72zm32 356V275.5l160-65v133.9l-160 80z"/>
-                                </svg>
-                  </a>
-              </li>
-      </ul>
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 *Fil 2 — dix tentatives de construire $\mathcal J(C_1,C_2)$ ou une distance équivalente entre deux clôtures K₄ distinctes, toutes négatives :*
 1. **Extension libre (Harary)** : pour n'importe quelle paire de K₄ cohérents, le théorème de balance de Harary garantit toujours une extension complètement cohérente sur les 8 sommets (fonction de commutation combinée) → $d=0$ **toujours**, vérifié par script et par argument général. Pseudo-métrique de D08, version la plus permissive, **trivialisée**.
 2. **Extension contrainte par (A)∧(B) de D29** (réutilisé tel quel, exigeant cohérence de signe globale par sommet sur les 6 arêtes de K₄) : condition (A) seule retombe dans Harary (2 solutions/16, triviale) ; condition (B) seule est **structurellement impossible** (principe des tiroirs sur 4 sommets à 2 valeurs de signe — aucune solution sur 16). Donc : trop souple ou impossible, rien d'utilisable entre les deux.
@@ -515,21 +439,16 @@ The Projective Dynamic Logo (PDL) programme derives fundamental physical constan
 
 ---
 
-  template: login.ftl
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 *Fil 1 — fuite inverse de Λ et absorption (priorité 1 de session, abandonnée puis réorientée) :*
 - Formalisation d'une « clôture absorbante » testée par Route B (rigidité interne de K₄ entre bords gauche/droite) : résultat LIBRE sur les trois appariements parfaits et la paire adjacente — aucune rigidité, mais test trop grossier pour conclure positivement.
 - Tentative de distance combinatoire multi-K₄ : abandonnée — la divisibilité tétraédrique (n_u=24=6 blocs, n_d=28=7 blocs, D47 C2) est un fait de comptage, **aucune règle d'assemblage explicite n'existe dans le corpus** (vérifié par recherche directe).
 - **Piège de l'horloge globale identifié** : présupposer un cycle de pulsation simultané entre clôtures distinctes importe silencieusement l'absence de délai qu'on cherche à mesurer.
 - **Constat plus profond** : la distinction même espace/temps n'est peut-être pas encore produite par C1–C4 à ce niveau — question reformulée plutôt que résolue.
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 *Fil 2 — la métrique relationnelle manquante (nouveau goulot d'étranglement identifié, haute confiance) :*
 - Quatre voies de recherche indépendantes convergent : (i) rigidité interne K₄ — libre mais sans distance ; (ii) distance multi-blocs — jamais définie, règle d'assemblage absente ; (iii) topologie K₄≅S² (D23) — donne n=3 et des rangs algébriques, **aucune longueur** ; (iv) longueur d'onde de Compton (PDL.tex) — importe c, pas indépendant.
 - **Conclusion retenue : PDL n'a, à ce jour, aucune notion de distance ou de métrique dérivée de C1–C4** — distinct du manque de théorie dynamique déjà identifié en D64. Chantier mis en pause ; nécessiterait probablement une extension axiomatique (candidat C5), pas une réutilisation de structure existante.
 - Clarification métrologique posée pour OP-D64-2 : la valeur numérique de c n'est pas une question physique sensée depuis 1983 (définition SI) ; l'objectif légitime est une borne combinatoire structurelle (saut/cycle), pas un nombre en m/s.
 
-    </main>
-*Superseded line(s) — preserved for history (uploaded version, 2026-10-29):*
 *Fil 3 — comptage macroscopique OP-D64-1, reformulation et tests négatifs supplémentaires :*
 - **Reformulation centrale retenue** : le problème n'est plus « 36,7 ordres de grandeur » mais « pourquoi une paire de nucléons engagés contribue exactement 8πα_G ≈ 1,48×10⁻³⁷ nats (α_G = constante de structure fine gravitationnelle), et non un bit complet ln2 ». Vérifié comme tautologie algébrique mass-invariante sur 4 masses (Soleil, M87*, Sgr A*, GW150914) — voir D64 v2, Proposition 3.
 - **Restriction surfacique de D64 (Prop. negative2) testée sur une seconde masse (M87*) : échec à 7,9 ordres de grandeur, pas 1,4.** Le résultat ne généralise pas — corrigé dans D64 v2.
@@ -1557,6 +1476,8 @@ Lors de la compilation de D05 v2, deux défauts silencieux ont été trouvés da
 
 ## State of the Programme (end of Session 74 suite)
 
+*Section historique (corpus C1–C4). Depuis décembre 2026, les statuts sont ceux d'E01 et de DM v38 ; les problèmes ouverts et les tests du modèle M4 sont dans DM v38 (Sections 10–11 et 15–16).*
+
 > **Avertissement Session 76.** Toute affirmation de fermeture causale inconditionnelle C1–C4 → $G$ dans cette section est **supersédée**. La chaîne porte l'hypothèse nommée **H$\varphi$** ($R_{\mathrm{surf}} = \varphi\,r_{\mathrm{val}}/3$, D05 v2, 10.5281/zenodo.22066454), et OP-B reste rouvert par D44v2. Voir Session 76, Fil 3. **Cette correction est désormais portée par DM v34 (10.5281/zenodo.22067627), qui fait référence** ; la présente section n'a pas été réécrite et sera refondue lors du prochain audit couche par couche.
 
 ### Collaboration PDL–OFN — état Session 73
@@ -1655,6 +1576,8 @@ G               [THÉORÈME — D21, D25, D43, D44 — 27 ppm CODATA]
 ---
 
 ## Open Problems (updated Session 74 suite ; **complétée Session 76** — voir OP-H$\varphi$-1 à 4, OP-D75-2 v3 et OP-D76-1 dans la section Session 76)
+
+*Section historique (corpus C1–C4). Depuis décembre 2026, les statuts sont ceux d'E01 et de DM v38 ; les problèmes ouverts et les tests du modèle M4 sont dans DM v38 (Sections 10–11 et 15–16).*
 
 ### Résolus dans les sessions récentes
 - **[RÉSOLU D42]** OP1 : Lemme H3 (Indifférence)
@@ -1768,6 +1691,8 @@ G               [THÉORÈME — D21, D25, D43, D44 — 27 ppm CODATA]
 
 ## Falsifiable Predictions (updated Session 66 — see below for the new S_BH(M) conjecture; GW250114 still not confronted)
 
+*Section historique (corpus C1–C4). Depuis décembre 2026, les statuts sont ceux d'E01 et de DM v38 ; les problèmes ouverts et les tests du modèle M4 sont dans DM v38 (Sections 10–11 et 15–16).*
+
 | ID | Observable | PDL value | PDG / obs. | Tension |
 |----|-----------|-----------|------------|---------|
 | P1 | μ = m_p/m_e | 1836.152670 | 1836.152673 | 1.8×10⁻⁹ |
@@ -1792,6 +1717,8 @@ G               [THÉORÈME — D21, D25, D43, D44 — 27 ppm CODATA]
 ---
 
 ## Dependency Map — Critical Path (updated Session 66)
+
+*Section historique (corpus C1–C4). Depuis décembre 2026, les statuts sont ceux d'E01 et de DM v38 ; les problèmes ouverts et les tests du modèle M4 sont dans DM v38 (Sections 10–11 et 15–16).*
 
 ```
 LAYER 0   C1–C4 (axiomes)
@@ -1855,6 +1782,17 @@ LAYER 19  PDL–OFN Bridge
 ---
 
 ## Instructions for Next Session
+
+**Priorités à partir du 7 décembre 2026 (modèle M4) :**
+
+1. **Publication Zenodo** — Cédric publie ensemble les sept brouillons à DOI réservé : A01, E01, P01, P02, G01, G02, DM v38 (nouvelle version de DM v37 ; « Related works » vers les six documents M4). Fichiers finaux dans le Drive « Quantique / 1 — Documents M4 » ; paquets de scripts dans « 2 — Archive des scripts ».
+2. **Site cedriclaubscher.ch** — après publication, coller les blocs « A Guided Journey » et liste des documents (Drive « 4 — Site internet ») ; vérifier le texte narratif du site (formules à retirer : « no free parameter beyond Δm_iso », « Hubble tension resolved », « causal chain closed », « unconditional theorems of C1–C4 »).
+3. **GitHub** — pousser ce fichier, `10.5281zenodo.txt` (entrée DM = v38), les sept PDF.
+4. **Ordre de travail de A01** — (i) Cédric tranche les points ouverts d'A01 (M4-OP1 à OP5, OP8, OP20 dans DM v38) ; (ii) les résultats du corpus marqués « à re-prouver » ou « à re-dériver » sont repris sous C1′–C4′, chacun avec un critère écrit avant le calcul ; (iii) seulement ensuite un résultat du corpus est utilisé avec M4.
+5. **Problèmes ouverts de M4** (DM v38, M4-OP1 à M4-OP20) — notamment : unicité de K₄ sous C3′ ; géométrie de l'accroche du récepteur ; zone de morphisme (μ) ; proportion des deux régimes du neutron ; X = τ_r/t dérivé avant la cible ; tenseur depuis une dynamique ; taille de la trame (Λ) ; écart (m_Δ − m_N)/m_N.
+6. **Règles de méthode** — scripts pré-enregistrés (règle et prédiction écrites avant le calcul) ; chaque étape au registre versionné (R4.xx) et au journal ; versions remplacées dans « Historique » ; Cédric décide les principes, Claude calcule, vérifie et critique.
+
+*Les priorités ci-dessous (Session 77) sont historiques : elles portent sur la chaîne C1–C4 → G du corpus, remplacée sous M4 (E01, R11).*
 
 Start by saying: *"Read PDL_context.md and the corpus files from the project."*
 
@@ -2082,7 +2020,6 @@ Start by saying: *"Read PDL_context.md and the corpus files from the project."*
 ## Session 78 — 30 October 2026 — Asymétrie d'interface réhabilitée ; D72 & DM36 publiés
 > **[CORRIGÉ en Session 79]** : l'affectation (28,28,24)/I_tot = 80 décrite ci-dessous est le motif **NEUTRON** (2×K28+K24). Le proton est **(24,24,28)**, I_tot = **76**. Conséquences : la forme exacte 3/10 = 24/80 est retirée du proton et réattribuée au neutron ; le spin proton devient 23/76 (tol 0,0526) ; le ΔΣ exact mentionné ci-dessous n'a jamais existé pour le proton. D72 → v2 (10.5281/zenodo.23793426) ; DM36 → DM37. Voir Session 79.
 
-
 ### Résumé
 - Correction structurelle de l'asymétrie du proton (campagnes v17–v18) : les nombres 28/28/24 ne sont PAS les liens internes des cœurs (H_A falsifiée) mais la structure de l'interface cœur/mer (H_B dérivée, familles déclarées a priori), I_tot = 80, partage 2+1 avec le quark d distingué.
 - Le partage (28,28,24) est FORCÉ : deux critères indépendants (déficit = sites/cœur = 4 ; cœur court divisible par d_bow = 8) sélectionnent chacun uniquement (28,28,24).
@@ -2127,3 +2064,68 @@ Start by saying: *"Read PDL_context.md and the corpus files from the project."*
 - **[NOUVEAU] OP-D72-2** — Campagne neutron : le motif (28,28,24)/80 porte dSigma = 3/10 **exact** — symétrie proton↔neutron du mécanisme à explorer (candidat D73 ; le défaut de parité s'appliquerait au seul proton).
 - Signature fractionnaire de T1 ~1,7σ (inchangé).
 
+
+## Période M4 — 1er novembre au 7 décembre 2026 — Audit du corpus (E01), modèle logique M4, nucléons, gravitation, valeur de G, DM v38
+
+### Résumé
+Cinq semaines de travail avec trois mouvements. (1) **Audit** : le corpus D01–D72e est relu contre lui-même ; les constats sont réunis dans un erratum unique, E01. (2) **Changement de modèle** : les axiomes C1–C4, appliqués dans le corpus sous trois lectures incompatibles, sont remplacés par C1′–C4′ ; le modèle logique M4 est fixé par 59 principes décidés par Cédric. (3) **Application** : proton, neutron, gravitation et valeur de G sont refaits sous M4, puis la cartographie globale est refondue (DM v38). Tout est consigné au registre versionné (R1.x à R4.91) et au journal, sur le Drive « Quantique ».
+
+### Audit du corpus — E01 (1er–12 novembre, compléments 1er et 4 décembre)
+- 113 entrées : 31 erreurs, 28 incohérences, 47 statuts surévalués, 7 remarques ; chaque entrée cite le document et la ligne.
+- Constats transversaux : C1 appliqué sous trois lectures (inversion globale des signes, commutation par un sous-ensemble, quart de tour) ; C4 ne sélectionne rien parmi les configurations équilibrées (X3) ; deux architectures du proton coexistaient, **H_A retenue le 7 novembre** (X1) ; 11 017 = 6μ arrondi, la règle « masse = nombre de relations » est un calage (X4) ; statut de G dans le corpus : ancré sur la mesure, circularité non levée (X5).
+- Décisions de Cédric de la période : H_A′ (10 nov.) ; **fuite = non-fermeture** (relation absente), plutôt que contradiction (11 nov., document de travail L01) ; consolidation nucléon (C01, non déposé).
+- Items R1–R11 (sous M4) : ce que M4 remplace, répond ou suspend ; items M1–M6 renvoyés à DM v38.
+
+### Le modèle M4 (à partir du 15 novembre)
+- Lignée de modèles M1 → M3 puis **M4 (15 nov., R2.0 : pulsation binaire stricte)**.
+- Axiomes **C1′–C4′** (A01) : passe collective exacte sur les couleurs des entités ($G^2=1$, un tour complet = une passe) ; toute configuration équilibrée, états de repos par **Leibniz et économie**, fuite seul défaut ; fermeture minimale = surface fermée orientable ; énergie $u$ par relation, passe collective à $c$, conservation des différences, cœurs comme motifs.
+- **59 principes** M4-1 à M4-59 (13 nov. – 3 déc.), tous décisions de Cédric ; retirés : M4-9 ; M4-23, M4-24 non utilisés.
+- Théorèmes A01 : équilibre de toute configuration ; $E=Nu$ dérivé d'un générateur par relation ; spin ½ et algèbre de Dirac du K₄ ; échelle de fermeture, décomposition $K_{28}=K_{24}+K_4+96$, charges des quarks.
+
+### Proton — P01 (rédigé à partir du 29 novembre)
+- **Mer icosaédrique régulière** (M4-34, décision de Cédric du 29 nov.) : $V=10(h^2+hk+k^2)+2$, retenue $(18,1)$, **V = 3432**, 10 290 relations (M4-36, choisie après lecture de μ sur deux mers).
+- **1/α = 4π · 2π√3 [1 + n_c/V], n_c = 7 − 16/V : 137,036002 (+0,02 ± 0,05 ppm)** ; linéarité par simultanéité (M4-37) ; récepteur accroché par un axe (M4-38, après lecture du résidu) ; facteur de milieu = transmission de la toile triangulaire (H41, lecture).
+- **m_p/m_e = 1835,981 (−94 ± 28 ppm)** en régime établi (S216) ; zone de morphisme ouverte.
+- Spin ½ du nucléon (T-m), charges par fermeture électrique (M4-25), loi de Gauss discrète.
+- Deux registres et descente proportionnelle (M4-44, M4-45) : ϱ = (8π√3/3) θ_e (1 + ζ) = 0,9454.
+- Pistes abandonnées consignées (compression de la mer, correction émetteur/récepteur 6/3339, etc.).
+
+### Neutron — P02 (30 novembre – 1er décembre)
+- Électron logé dans un cœur d du neutron initial (M4-39), deux K₂₈ équivalents (M4-40), même mer que le proton.
+- Deux régimes (≈ 60/40) ; **surtension** ≈ 77 relations non payées par la masse → neutron libre non stationnaire (M4-41).
+- **m_n/m_e = 1838,466 (−118 ± 42 ppm), m_n − m_p = 2,49 ± 0,09 m_e** (2,531 mesuré).
+- Scission collective sans mémoire : 77 relations de tension au même instant, poids ½, losanges de frontière × 2 axes (M4-42, M4-43) ; **τ_n = 892 ± 15 s** (bouteilles 877,75 s, faisceaux 887,7 s). Choix faits après lecture consignés (77, facteur 2 des axes, descente).
+
+### Gravitation — G01 (2 décembre)
+- Environnement = **trame cubique à faces centrées** d'entités binaires (M4-46, M4-47) ; une fermeture est un **nœud** de la trame.
+- Gravitation = **flux de lecture** fourni par la trame (M4-48) ; ψ ∝ 1/r isotrope à 0,06 %, coefficient A = 1/(8√2π) prédit et trouvé à 0,01 % (S217).
+- Champ en mouvement contracté de 1/γ (S220) ; toute énergie pèse, liaison comptée une fois avec les tensions au poids de Tolman (S221) ; les six axes du cubique à faces centrées portent un tenseur (S222) ; **conservation des événements de passe** (M4-54) → **Schwarzschild extérieur exact, γ = β = 1**, 1,75″, 42,98″/siècle.
+- G non dérivé dans G01 : fixe la maille de la trame (≈ 10 longueurs de Planck) par X = τ_r/t = 2,13·10²².
+
+### Valeur de G — G02 (3–4 décembre)
+- Pistes négatives : S223, S224 ; H54 (énergie résiduelle) ; H55 et S225 (cascade de fuites, 1440 formules, 0 coïncidence) ; S228 (816 formules, meilleure +74 ppm) ; H56 (14/11, −55 ppm) jugée « pas bonne » par Cédric.
+- Principes de Cédric : G est une traduction métrique (M4-55) ; compte 2ⁿ (M4-56) ; surface minimale, triangle de 3 nœuds sur 14 de la maille, **11/14** (M4-57) ; **n = 3²·2⁴ + 4 = 148** (M4-58) ; **émission du nœud vers la trame, ε = 1/N_p**, N_p = 6m_p/m_e = 11 016,92 (M4-59).
+- **G m_e²/(hc) = (3/4)² (√2π)⁻¹ (11/14)(1 + 1/N_p) 2⁻¹⁴⁸ → G = 6,674536·10⁻¹¹ (+35 ppm, +1,58 σ de CODATA)** (S229, v266).
+- Statut déclaré : principes posés en connaissant la cible (148 imposé par log₂X², 11/14 lu dans la fraction continue, N choisi après calcul des deux options). Conséquences : universalité (MICROSCOPE), Ġ = 0 ; Λ ramené à la taille de la trame (identité holographique), non testable sans principe global. Critère de réfutation : G convergé à ≤ 10 ppm à plus de 3 σ de 6,674536·10⁻¹¹.
+
+### Mise en cohérence, figures, reproductibilité (4–6 décembre)
+- Six documents A01, E01, P01, P02, G01, G02 rendus cohérents (résumés corrigés : A01 « 59 principles », E01 R11, G01 renvoi à G02) ; figures TikZ ajoutées (A01 : K₄ et passe, dépendances, trame ; G02 : maille de 14 nœuds, chaîne de G).
+- Archive des scripts v259–v266 et paquets par document (E01, P01, P02, G01, G02) avec README en anglais ; scripts manquants signalés (v41, v47, v166b, v191, v249).
+- Drive « Quantique » réorganisé : 1 — Documents M4 ; 2 — Archive des scripts ; 3 — Registre et journal ; 4 — Site internet ; Historique (versions remplacées).
+
+### Dépôts Zenodo (6–7 décembre)
+- DOI réservés par Cédric : A01 24907662, E01 24907963, P01 24908184, P02 24908383, G01 24908458, G02 24908532, **DM v38 24934070** (préfixe 10.5281/zenodo.).
+- DOI insérés dans toutes les bibliographies et sous la date de chaque document ; références à l'archive redirigées vers le paquet de scripts de chaque dépôt (pas de dépôt séparé de l'archive).
+- `10.5281zenodo.txt` mis à jour par Cédric (entrée DM = v38).
+
+### DM v38 (7 décembre)
+- Décisions de Cédric : « Refonte centrée sur M4 » ; PDL-V « Réduire à une fiche ».
+- 43 pages : Partie I (M4 : axiomes, principes expliqués groupe par groupe, proton, neutron, gravitation, G, sorties, choix faits après lecture, 20 problèmes ouverts M4-OP1 à OP20, 11 tests) ; Partie II (corpus en 16 fiches de secteur avec statuts E01 ; problèmes ouverts et prédictions P1–P20 de v37 avec statut) ; Partie III (fiche PDL-V) ; annexe des 59 principes ; sept figures reprises d'A01, P01, P02, G01, G02.
+- Points M1–M6 d'E01 traités : réfutation de H_A retirée ; théorème Hubble retiré ; chaîne vers G retirée ; « complet »/« inconditionnel » abaissés ; fiche D22, D41, résumé D54, f = 144/917 retirés ; DOI D51–D53 vérifiés.
+- Bibliographie générée depuis `10.5281zenodo.txt` ; style `unsrt` (unsrtnat casse au-delà de 26 entrées même auteur-année ; aucune `\citet` dans DM v38).
+
+### Site cedriclaubscher.ch
+- Blocs HTML préparés (Drive « 4 — Site internet ») : « A Guided Journey » en cinq phases centrées sur M4 ; liste des 104 documents avec statut DM v38. À coller après publication Zenodo. Texte narratif du site non vérifié (site inaccessible à l'outil).
+
+### Fichier de contexte
+- Ce fichier a été nettoyé le 7 décembre 2026 : des fragments d'une page de connexion web (HTML/JavaScript, dont un jeton de session) et des marqueurs de fusion « Superseded line(s) — preserved for history » / « PRESERVED-HISTORY » s'étaient insérés dans les sections du début ; ils ont été retirés sans toucher au contenu.
